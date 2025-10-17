@@ -1,0 +1,23 @@
+body
+{
+  background:#fafafa
+}
+.category-btn.active{
+  color:#fff;border-color:#0d6efd;background-color:#0d6efd
+}
+.post-card{
+  transition:transform .15s ease,box-shadow .15s ease
+}
+.post-card:hover
+{
+  transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.08)
+}
+.post-image
+{
+  height:160px;object-fit:cover
+}
+.tag
+{
+  font-size:.75rem
+}
+

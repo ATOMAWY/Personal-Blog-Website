@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+
+    <title>Yassin Amr - Personal Blog Homepage </title>
+  </head>
+  <body>
+    <header class="py-4 border-bottom bg-light">
+      <div class="container d-flex flex-column flex-md-row align-items-md-center gap-3 justify-content-between">
+        <div class="d-flex align-items-center gap-2">
+          <i class="fa-solid fa-pen-nib fa-xl text-primary"></i>
+          <h1 class="h4 m-0">Yassin Amr Blog</h1>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn btn-outline-primary btn-sm category-btn active" data-category="All">
+            <i class="fa-solid fa-border-all"></i>
+            All
+          </button>
+          <button class="btn btn-outline-primary btn-sm category-btn" data-category="Tech">
+            <i class="fa-solid fa-microchip"></i>
+            Tech
+          </button>
+          <button class="btn btn-outline-primary btn-sm category-btn" data-category="Travel">
+            <i class="fa-solid fa-plane"></i>
+            Travel
+          </button>
+          <button class="btn btn-outline-primary btn-sm category-btn" data-category="Food">
+            <i class="fa-solid fa-utensils"></i>
+            Food
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container py-4">
+      <div class="row g-3 align-items-center mb-3">
+        <div class="col-12 col-md-6">
+          <div class="input-group">
+            <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input id="searchInput" type="text" class="form-control" placeholder="Search posts by title..." />
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="input-group">
+            <span class="input-group-text bg-white"><i class="fa-solid fa-layer-group"></i></span>
+            <select id="perPageSelect" class="form-select">
+              <option value="3">3 / page</option>
+              <option value="6" selected>6 / page</option>
+              <option value="9">9 / page</option>
+            </select>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 text-end">
+          <span id="resultsCount" class="text-muted small"></span>
+        </div>
+      </div>
+
+      <div id="postsGrid" class="row g-4"></div>
+
+      <div class="d-flex justify-content-between align-items-center mt-4">
+        <button id="prevBtn" class="btn btn-outline-secondary btn-sm">
+          <i class="fa-solid fa-chevron-left"></i>
+          Prev
+        </button>
+        <div class="d-flex align-items-center gap-2">
+          <span class="small text-muted">Page</span>
+          <span id="pageIndicator" class="fw-semibold"></span>
+        </div>
+        <button id="nextBtn" class="btn btn-outline-secondary btn-sm">
+          Next
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
